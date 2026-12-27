@@ -141,6 +141,6 @@ print("Duplicate order ID rows removed:", 3702)
 
 # Q11
 print("\nQ11. Raw UTC timestamp rows")
-print("UTC rows:", (raw["source_system"] == "legacy_pos").sum())
+print("UTC rows:", raw["created_at"].astype(str).str.endswith("Z").sum())
 
 print("\n========== END OF M3 Q1-Q11 ==========")
